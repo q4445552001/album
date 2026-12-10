@@ -1,5 +1,21 @@
 List = [...List,
 	{
+		"title": "2026高雄駁二動漫祭 Day2",
+		"date": "20261206",
+		"productUrl": "https://photos.app.goo.gl/wZSqcfvbRJiDPcmB6",
+		"mediaItemsCount": "58",
+		"Des": "高雄駁二藝術特區",
+		"coverPhotoBaseUrl": "https://lh3.googleusercontent.com/pw/AP1GczN4mYmDk6VniUV3_BPQY7gxlrn4sQKs8sLPVOGSIjldspDmq-PJvbg4jLDt2XPHayVFY31Bx8rqOhTMUy73iRxJE24XKfbvbenT6dLIPXVXc7g2HAqh"
+	},
+	{
+		"title": "2026高雄駁二動漫祭 Day1",
+		"date": "20261205",
+		"productUrl": "https://photos.app.goo.gl/oYfkM3dCFBBQmiNN8",
+		"mediaItemsCount": "45",
+		"Des": "高雄駁二藝術特區",
+		"coverPhotoBaseUrl": "https://lh3.googleusercontent.com/pw/AP1GczOP0zHF1M2Zw_4bVN1uVpzMDalkSwdD7xHETLXPRDMmcXvobEtqeekRyQ0sxDsAGNr6FDwjb3zIlUo4-Fjmpda21moz5asp2X_NMVtAzf2FhMmuZzWH"
+	},
+	{
 		"title": "2026冬戀高捷動漫祭 Day2",
 		"date": "20261129",
 		"productUrl": "https://photos.app.goo.gl/uVhwL71cjSVdTREX9",
@@ -11,7 +27,7 @@ List = [...List,
 		"title": "2026冬戀高捷動漫祭 Day1",
 		"date": "20261128",
 		"productUrl": "https://photos.app.goo.gl/r1Rd2kaummuAdPzm6",
-		"mediaItemsCount": "33",
+		"mediaItemsCount": "32",
 		"Des": "高雄捷運美麗島站",
 		"coverPhotoBaseUrl": "https://lh3.googleusercontent.com/pw/AP1GczNKo0KZodXPcnGjq_bgiwDBnW8zpwpfzYK_aFhIqRol3KE9xOrmHFlpTP8e7FXNMxW3up1TEcTz6lktygzRoKJy5nhXe3MpWzaSDIFhch3LKbGJHr2d"
 	},
