@@ -33,6 +33,17 @@
         flex-grow: 1;
     }
 
+    li.placeholder {
+        flex: 10 0 0;
+        min-width: 0;
+        height: 100px;
+
+        /* 可將網址替換為自訂的「無」圖片 */
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect width='100' height='100' fill='%23eee'/%3E%3Ctext x='50' y='50' dominant-baseline='central' text-anchor='middle' font-size='24' fill='%23999'%3E%E7%84%A1%3C/text%3E%3C/svg%3E");
+        background-size: 100px 100px;
+        background-repeat: repeat-x;
+    }
+
     li:last-child {
         flex-grow: 10;
     }
@@ -94,4 +105,5 @@
 
         $obj.append(html);
     });
+    $obj.append('<li class="placeholder" aria-hidden="true"></li>');
 </script>
