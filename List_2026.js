@@ -1,9 +1,9 @@
 List = [...List,
 	{
 		"title": "2026冬戀高捷動漫祭",
-		"date": "20261212",
+		"date": "20261212、16",
 		"productUrl": "https://photos.app.goo.gl/fxYLPjnDv7bRiPtv9",
-		"mediaItemsCount": "14",
+		"mediaItemsCount": "21",
 		"Des": "高雄捷運美麗島站",
 		"coverPhotoBaseUrl": "https://lh3.googleusercontent.com/pw/AP1GczOOjxEApKnRs977_gO2twuQmLfvjpHLyQ6VgU0VsYsLZ4siicarT00PO914T_8LEp84KOwrhqbBB77I68TWbUW452sPw23gBbh7iIMt4xFXUnVC7BKX"
 	},
